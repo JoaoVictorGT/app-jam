@@ -1,0 +1,65 @@
+{
+  "@@locale": "en",
+  "appTitle": "AppJam",
+
+  "commonCancel": "Cancel",
+  "commonSave": "Save",
+  "commonNext": "Next",
+  "commonBack": "Back",
+  "commonFinish": "Finish",
+  "commonYes": "Yes",
+  "commonNo": "No",
+  "commonLoading": "Loading...",
+  "commonGenericError": "Something went wrong. Please try again.",
+  "commonNetworkError": "Could not connect to the server.",
+  "commonLogout": "Log out",
+
+  "loginTitle": "Log in",
+  "loginButton": "Log in",
+  "loginError": "Invalid email or password",
+  "loginNoAccountPrompt": "Don't have an account?",
+  "loginCreateAccountLink": "Create account",
+
+  "registerTitle": "Create account",
+  "registerButton": "Create account",
+  "registerHaveAccountPrompt": "Already have an account?",
+  "registerLoginLink": "Log in",
+  "registerEmailInUse": "This email is already registered",
+
+  "fieldEmailLabel": "Email",
+  "fieldEmailInvalid": "Enter a valid email",
+  "fieldPasswordLabel": "Password",
+  "fieldPasswordTooShort": "Password must be at least 8 characters",
+  "fieldNicknameLabel": "Nickname",
+  "fieldNicknameRequired": "Enter a nickname",
+
+  "onboardingWelcomeTitle": "Let's set up your profile",
+  "onboardingWelcomeSubtitle": "This helps other musicians find you",
+  "onboardingInstrumentsTitle": "Which instruments do you play?",
+  "onboardingLevelTitle": "What's your level in {instrument}?",
+  "@onboardingLevelTitle": {
+    "placeholders": {
+      "instrument": {"type": "String"}
+    }
+  },
+  "onboardingSelectAtLeastOne": "Select at least one instrument",
+  "onboardingBandQuestion": "Are you already in a band?",
+  "onboardingBandNameLabel": "Band name",
+  "onboardingStart": "Get started",
+
+  "instrumentVocal": "Vocals",
+  "instrumentGuitarra": "Guitar",
+  "instrumentViolao": "Acoustic guitar",
+  "instrumentBaixo": "Bass",
+  "instrumentBateria": "Drums",
+  "instrumentPercussao": "Percussion",
+  "instrumentSopro": "Wind instrument",
+  "instrumentTecladoPiano": "Keyboard/Piano",
+  "instrumentOutro": "Other",
+
+  "levelIniciante": "Beginner",
+  "levelAprendendo": "Learning",
+  "levelSeiMeVirar": "Can get by",
+  "levelTocoBem": "Play well",
+  "levelProfissional": "Professional"
+}

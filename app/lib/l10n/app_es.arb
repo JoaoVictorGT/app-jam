@@ -1,0 +1,65 @@
+{
+  "@@locale": "es",
+  "appTitle": "AppJam",
+
+  "commonCancel": "Cancelar",
+  "commonSave": "Guardar",
+  "commonNext": "Siguiente",
+  "commonBack": "Atrás",
+  "commonFinish": "Finalizar",
+  "commonYes": "Sí",
+  "commonNo": "No",
+  "commonLoading": "Cargando...",
+  "commonGenericError": "Algo salió mal. Inténtalo de nuevo.",
+  "commonNetworkError": "No se pudo conectar con el servidor.",
+  "commonLogout": "Cerrar sesión",
+
+  "loginTitle": "Iniciar sesión",
+  "loginButton": "Iniciar sesión",
+  "loginError": "Correo o contraseña inválidos",
+  "loginNoAccountPrompt": "¿No tienes una cuenta?",
+  "loginCreateAccountLink": "Crear cuenta",
+
+  "registerTitle": "Crear cuenta",
+  "registerButton": "Crear cuenta",
+  "registerHaveAccountPrompt": "¿Ya tienes una cuenta?",
+  "registerLoginLink": "Iniciar sesión",
+  "registerEmailInUse": "Este correo ya está registrado",
+
+  "fieldEmailLabel": "Correo electrónico",
+  "fieldEmailInvalid": "Introduce un correo válido",
+  "fieldPasswordLabel": "Contraseña",
+  "fieldPasswordTooShort": "La contraseña debe tener al menos 8 caracteres",
+  "fieldNicknameLabel": "Apodo",
+  "fieldNicknameRequired": "Introduce un apodo",
+
+  "onboardingWelcomeTitle": "Configuremos tu perfil",
+  "onboardingWelcomeSubtitle": "Esto ayuda a otros músicos a encontrarte",
+  "onboardingInstrumentsTitle": "¿Qué instrumentos tocas?",
+  "onboardingLevelTitle": "¿Cuál es tu nivel en {instrument}?",
+  "@onboardingLevelTitle": {
+    "placeholders": {
+      "instrument": {"type": "String"}
+    }
+  },
+  "onboardingSelectAtLeastOne": "Selecciona al menos un instrumento",
+  "onboardingBandQuestion": "¿Ya tocas en una banda?",
+  "onboardingBandNameLabel": "Nombre de la banda",
+  "onboardingStart": "Empezar",
+
+  "instrumentVocal": "Voz",
+  "instrumentGuitarra": "Guitarra eléctrica",
+  "instrumentViolao": "Guitarra acústica",
+  "instrumentBaixo": "Bajo",
+  "instrumentBateria": "Batería",
+  "instrumentPercussao": "Percusión",
+  "instrumentSopro": "Instrumento de viento",
+  "instrumentTecladoPiano": "Teclado/Piano",
+  "instrumentOutro": "Otro",
+
+  "levelIniciante": "Principiante",
+  "levelAprendendo": "Aprendiendo",
+  "levelSeiMeVirar": "Me defiendo",
+  "levelTocoBem": "Toco bien",
+  "levelProfissional": "Profesional"
+}

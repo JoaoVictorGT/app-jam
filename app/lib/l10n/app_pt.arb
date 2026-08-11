@@ -1,0 +1,66 @@
+{
+  "@@locale": "pt",
+  "appTitle": "AppJam",
+  "@appTitle": {"description": "Nome do aplicativo"},
+
+  "commonCancel": "Cancelar",
+  "commonSave": "Salvar",
+  "commonNext": "Próximo",
+  "commonBack": "Voltar",
+  "commonFinish": "Concluir",
+  "commonYes": "Sim",
+  "commonNo": "Não",
+  "commonLoading": "Carregando...",
+  "commonGenericError": "Algo deu errado. Tente novamente.",
+  "commonNetworkError": "Não foi possível conectar ao servidor.",
+  "commonLogout": "Sair",
+
+  "loginTitle": "Entrar",
+  "loginButton": "Entrar",
+  "loginError": "E-mail ou senha inválidos",
+  "loginNoAccountPrompt": "Não tem uma conta?",
+  "loginCreateAccountLink": "Criar conta",
+
+  "registerTitle": "Criar conta",
+  "registerButton": "Criar conta",
+  "registerHaveAccountPrompt": "Já tem uma conta?",
+  "registerLoginLink": "Entrar",
+  "registerEmailInUse": "Este e-mail já está cadastrado",
+
+  "fieldEmailLabel": "E-mail",
+  "fieldEmailInvalid": "Informe um e-mail válido",
+  "fieldPasswordLabel": "Senha",
+  "fieldPasswordTooShort": "A senha deve ter no mínimo 8 caracteres",
+  "fieldNicknameLabel": "Apelido",
+  "fieldNicknameRequired": "Informe um apelido",
+
+  "onboardingWelcomeTitle": "Vamos configurar seu perfil",
+  "onboardingWelcomeSubtitle": "Isso ajuda outros músicos a te encontrarem",
+  "onboardingInstrumentsTitle": "Quais instrumentos você toca?",
+  "onboardingLevelTitle": "Qual seu nível em {instrument}?",
+  "@onboardingLevelTitle": {
+    "placeholders": {
+      "instrument": {"type": "String"}
+    }
+  },
+  "onboardingSelectAtLeastOne": "Selecione ao menos um instrumento",
+  "onboardingBandQuestion": "Você já toca em uma banda?",
+  "onboardingBandNameLabel": "Nome da banda",
+  "onboardingStart": "Começar",
+
+  "instrumentVocal": "Vocal",
+  "instrumentGuitarra": "Guitarra",
+  "instrumentViolao": "Violão",
+  "instrumentBaixo": "Baixo",
+  "instrumentBateria": "Bateria",
+  "instrumentPercussao": "Percussão",
+  "instrumentSopro": "Sopro",
+  "instrumentTecladoPiano": "Teclado/Piano",
+  "instrumentOutro": "Outro",
+
+  "levelIniciante": "Iniciante",
+  "levelAprendendo": "Aprendendo",
+  "levelSeiMeVirar": "Me viro",
+  "levelTocoBem": "Toco bem",
+  "levelProfissional": "Profissional"
+}

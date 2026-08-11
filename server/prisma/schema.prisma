@@ -1,0 +1,54 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  nickname     String
+  photoUrl     String?
+  playsInBand  Boolean  @default(false)
+  bandName     String?
+  createdAt    DateTime @default(now())
+
+  instruments UserInstrument[]
+  interests   Interest[]
+  favorites   Favorite[]
+}
+
+model UserInstrument {
+  id         String @id @default(uuid())
+  userId     String
+  instrument String // vocal, guitarra, violao, baixo, bateria, percussao, sopro, teclado_piano, outro
+  level      String // iniciante, aprendendo, sei_me_virar, toco_bem, profissional
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Interest {
+  id        String   @id @default(uuid())
+  userId    String
+  placeId   String // Google Place ID
+  placeName String
+  date      DateTime
+  time      String
+  status    String   @default("active") // active | cancelled
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Favorite {
+  id        String @id @default(uuid())
+  userId    String
+  placeId   String
+  placeName String
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}

@@ -1,0 +1,65 @@
+{
+  "@@locale": "de",
+  "appTitle": "AppJam",
+
+  "commonCancel": "Abbrechen",
+  "commonSave": "Speichern",
+  "commonNext": "Weiter",
+  "commonBack": "Zurück",
+  "commonFinish": "Fertig",
+  "commonYes": "Ja",
+  "commonNo": "Nein",
+  "commonLoading": "Wird geladen...",
+  "commonGenericError": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+  "commonNetworkError": "Verbindung zum Server nicht möglich.",
+  "commonLogout": "Abmelden",
+
+  "loginTitle": "Anmelden",
+  "loginButton": "Anmelden",
+  "loginError": "E-Mail oder Passwort ungültig",
+  "loginNoAccountPrompt": "Noch kein Konto?",
+  "loginCreateAccountLink": "Konto erstellen",
+
+  "registerTitle": "Konto erstellen",
+  "registerButton": "Konto erstellen",
+  "registerHaveAccountPrompt": "Bereits ein Konto?",
+  "registerLoginLink": "Anmelden",
+  "registerEmailInUse": "Diese E-Mail ist bereits registriert",
+
+  "fieldEmailLabel": "E-Mail",
+  "fieldEmailInvalid": "Gib eine gültige E-Mail-Adresse ein",
+  "fieldPasswordLabel": "Passwort",
+  "fieldPasswordTooShort": "Das Passwort muss mindestens 8 Zeichen haben",
+  "fieldNicknameLabel": "Spitzname",
+  "fieldNicknameRequired": "Gib einen Spitznamen ein",
+
+  "onboardingWelcomeTitle": "Lass uns dein Profil einrichten",
+  "onboardingWelcomeSubtitle": "So finden dich andere Musiker leichter",
+  "onboardingInstrumentsTitle": "Welche Instrumente spielst du?",
+  "onboardingLevelTitle": "Wie ist dein Niveau bei {instrument}?",
+  "@onboardingLevelTitle": {
+    "placeholders": {
+      "instrument": {"type": "String"}
+    }
+  },
+  "onboardingSelectAtLeastOne": "Wähle mindestens ein Instrument",
+  "onboardingBandQuestion": "Spielst du bereits in einer Band?",
+  "onboardingBandNameLabel": "Bandname",
+  "onboardingStart": "Loslegen",
+
+  "instrumentVocal": "Gesang",
+  "instrumentGuitarra": "E-Gitarre",
+  "instrumentViolao": "Akustikgitarre",
+  "instrumentBaixo": "Bass",
+  "instrumentBateria": "Schlagzeug",
+  "instrumentPercussao": "Percussion",
+  "instrumentSopro": "Blasinstrument",
+  "instrumentTecladoPiano": "Keyboard/Klavier",
+  "instrumentOutro": "Andere",
+
+  "levelIniciante": "Anfänger",
+  "levelAprendendo": "Lernend",
+  "levelSeiMeVirar": "Komme zurecht",
+  "levelTocoBem": "Spiele gut",
+  "levelProfissional": "Profi"
+}
