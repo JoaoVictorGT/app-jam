@@ -61,5 +61,49 @@
   "levelAprendendo": "Lernend",
   "levelSeiMeVirar": "Komme zurecht",
   "levelTocoBem": "Spiele gut",
-  "levelProfissional": "Profi"
+  "levelProfissional": "Profi",
+
+  "navSearch": "Suche",
+  "navMyInterests": "Meine Interessen",
+
+  "searchFilterRelevance": "Relevanz",
+  "searchDistanceLabel": "Entfernung",
+  "searchDistanceValue": "{km} km",
+  "@searchDistanceValue": {
+    "placeholders": {
+      "km": {"type": "String"}
+    }
+  },
+  "searchLocationServiceDisabled": "Aktiviere den Standortdienst, um Orte in der Nähe zu suchen",
+  "searchLocationPermissionDenied": "Auf deinen Standort konnte nicht zugegriffen werden",
+  "searchLocationRetry": "Erneut versuchen",
+  "searchEmptyResults": "Keine Orte in diesem Umkreis gefunden",
+
+  "placeMarkInterest": "Interesse markieren",
+  "placeInterestMarkedLabel": "Interesse markiert",
+  "placeUndoInterest": "Rückgängig",
+  "placeFavoriteTooltip": "Favorisieren",
+  "placeUnfavoriteTooltip": "Aus Favoriten entfernen",
+
+  "interestPickerTitle": "Datum und Uhrzeit wählen",
+  "interestPickerConfirm": "Bestätigen",
+  "interestCancellationTooLate": "Ein Interesse kann nur bis 48h vor dem geplanten Termin storniert werden",
+
+  "myInterestsTitle": "Meine Interessen",
+  "myInterestsEmpty": "Du hast noch kein Interesse markiert",
+  "myInterestsCancelAction": "Interesse stornieren",
+  "myInterestsCancelConfirmTitle": "Interesse stornieren?",
+  "myInterestsCancelConfirmMessage": "Möchtest du dein Interesse an {place} stornieren?",
+  "@myInterestsCancelConfirmMessage": {
+    "placeholders": {
+      "place": {"type": "String"}
+    }
+  },
+
+  "bandLabel": "Band: {bandName}",
+  "@bandLabel": {
+    "placeholders": {
+      "bandName": {"type": "String"}
+    }
+  }
 }

@@ -3,6 +3,9 @@ import cors from "cors";
 import express from "express";
 import { errorHandler } from "./middlewares/errorHandler";
 import authRoutes from "./routes/auth.routes";
+import favoritesRoutes from "./routes/favorites.routes";
+import interestsRoutes from "./routes/interests.routes";
+import placesRoutes from "./routes/places.routes";
 import usersRoutes from "./routes/users.routes";
 
 const app = express();
@@ -16,6 +19,9 @@ app.get("/health", (_req, res) => {
 
 app.use("/api/auth", authRoutes);
 app.use("/api/users", usersRoutes);
+app.use("/api/places", placesRoutes);
+app.use("/api/interests", interestsRoutes);
+app.use("/api/favorites", favoritesRoutes);
 
 app.use(errorHandler);
 

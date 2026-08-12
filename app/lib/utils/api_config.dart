@@ -14,4 +14,8 @@ class ApiConfig {
     }
     return 'http://localhost:3000/api';
   }
+
+  /// Origem do backend sem o sufixo `/api`, usada para resolver caminhos
+  /// relativos retornados pela API (ex: proxy de fotos de locais).
+  static String get origin => baseUrl.replaceFirst(RegExp(r'/api$'), '');
 }
