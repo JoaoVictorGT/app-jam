@@ -106,5 +106,46 @@
     "placeholders": {
       "bandName": {"type": "String"}
     }
-  }
+  },
+
+  "menuTitle": "Menu",
+  "menuMyData": "Meus Dados",
+  "menuMyDataSubtitle": "Altere as informações do seu perfil",
+  "menuFavorites": "Favoritos",
+  "menuFavoritesSubtitle": "Meus Favoritos",
+  "menuSecurity": "Segurança",
+  "menuSecuritySubtitle": "Altere sua senha de acesso",
+  "menuPreferences": "Preferências",
+  "menuPreferencesSubtitle": "Personalize sua experiência no aplicativo",
+  "menuFooterDevelopedBy": "Desenvolvido por GTMZ Tech Solutions S.A.",
+
+  "myDataTitle": "Meus Dados",
+  "myDataDeleteAccount": "Excluir conta",
+  "myDataSaveSuccess": "Perfil atualizado com sucesso",
+
+  "deleteAccountTitle": "Tem certeza que deseja excluir sua conta?",
+  "deleteAccountWarning": "Essa ação não pode ser desfeita. Todos os seus dados, interesses e favoritos serão excluídos permanentemente.",
+
+  "securityTitle": "Segurança",
+  "securityCurrentPassword": "Senha atual",
+  "securityNewPassword": "Nova senha",
+  "securityConfirmPassword": "Confirmar nova senha",
+  "securitySave": "Alterar senha",
+  "securitySuccess": "Senha alterada com sucesso",
+  "securityErrorWrongCurrent": "Senha atual incorreta",
+  "securityErrorMismatch": "As senhas não coincidem",
+
+  "preferencesTitle": "Preferências",
+  "preferencesAppearance": "Alterar aparência",
+  "preferencesLanguage": "Alterar idioma",
+  "appearanceLight": "Modo claro",
+  "appearanceDark": "Modo escuro",
+  "appearanceSystem": "Usar configuração do dispositivo",
+  "languagePtBr": "Português - Brasil",
+  "languageEnUk": "English - UK",
+  "languageEsEs": "Español - España",
+  "languageDeDe": "Deutsch - Deutschland",
+
+  "favoritesTitle": "Favoritos",
+  "favoritesEmpty": "Você ainda não favoritou nenhum local"
 }
