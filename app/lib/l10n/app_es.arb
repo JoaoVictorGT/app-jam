@@ -61,5 +61,49 @@
   "levelAprendendo": "Aprendiendo",
   "levelSeiMeVirar": "Me defiendo",
   "levelTocoBem": "Toco bien",
-  "levelProfissional": "Profesional"
+  "levelProfissional": "Profesional",
+
+  "navSearch": "Buscar",
+  "navMyInterests": "Mis intereses",
+
+  "searchFilterRelevance": "Relevancia",
+  "searchDistanceLabel": "Distancia",
+  "searchDistanceValue": "{km} km",
+  "@searchDistanceValue": {
+    "placeholders": {
+      "km": {"type": "String"}
+    }
+  },
+  "searchLocationServiceDisabled": "Activa la ubicación del dispositivo para buscar lugares cercanos",
+  "searchLocationPermissionDenied": "No se pudo acceder a tu ubicación",
+  "searchLocationRetry": "Intentar de nuevo",
+  "searchEmptyResults": "No se encontraron lugares en ese radio",
+
+  "placeMarkInterest": "Marcar interés",
+  "placeInterestMarkedLabel": "Interés marcado",
+  "placeUndoInterest": "Deshacer",
+  "placeFavoriteTooltip": "Marcar como favorito",
+  "placeUnfavoriteTooltip": "Quitar de favoritos",
+
+  "interestPickerTitle": "Elige fecha y hora",
+  "interestPickerConfirm": "Confirmar",
+  "interestCancellationTooLate": "Solo puedes cancelar el interés hasta 48h antes de la fecha marcada",
+
+  "myInterestsTitle": "Mis intereses",
+  "myInterestsEmpty": "Todavía no has marcado ningún interés",
+  "myInterestsCancelAction": "Cancelar interés",
+  "myInterestsCancelConfirmTitle": "¿Cancelar interés?",
+  "myInterestsCancelConfirmMessage": "¿Deseas cancelar tu interés en {place}?",
+  "@myInterestsCancelConfirmMessage": {
+    "placeholders": {
+      "place": {"type": "String"}
+    }
+  },
+
+  "bandLabel": "Banda: {bandName}",
+  "@bandLabel": {
+    "placeholders": {
+      "bandName": {"type": "String"}
+    }
+  }
 }

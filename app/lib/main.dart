@@ -6,27 +6,49 @@ import 'controllers/onboarding_controller.dart';
 import 'l10n/app_localizations.dart';
 import 'services/api_service.dart';
 import 'services/auth_service.dart';
+import 'services/favorite_service.dart';
+import 'services/interest_service.dart';
+import 'services/places_service.dart';
 import 'services/storage_service.dart';
 import 'views/auth/login_screen.dart';
-import 'views/home_placeholder_screen.dart';
+import 'views/home_shell.dart';
 import 'views/onboarding/onboarding_screen.dart';
 
 void main() {
   final storageService = StorageService();
   final apiService = ApiService(storageService);
   final authService = AuthService(apiService, storageService);
+  final placesService = PlacesService(apiService);
+  final interestService = InterestService(apiService);
+  final favoriteService = FavoriteService(apiService);
   final authController = AuthController(authService);
 
   apiService.onSessionExpired = authController.forceLogout;
   authController.bootstrap();
 
-  runApp(AppJamApp(authService: authService, authController: authController));
+  runApp(AppJamApp(
+    authService: authService,
+    placesService: placesService,
+    interestService: interestService,
+    favoriteService: favoriteService,
+    authController: authController,
+  ));
 }
 
 class AppJamApp extends StatelessWidget {
-  const AppJamApp({super.key, required this.authService, required this.authController});
+  const AppJamApp({
+    super.key,
+    required this.authService,
+    required this.placesService,
+    required this.interestService,
+    required this.favoriteService,
+    required this.authController,
+  });
 
   final AuthService authService;
+  final PlacesService placesService;
+  final InterestService interestService;
+  final FavoriteService favoriteService;
   final AuthController authController;
 
   @override
@@ -34,6 +56,9 @@ class AppJamApp extends StatelessWidget {
     return MultiProvider(
       providers: [
         Provider<AuthService>.value(value: authService),
+        Provider<PlacesService>.value(value: placesService),
+        Provider<InterestService>.value(value: interestService),
+        Provider<FavoriteService>.value(value: favoriteService),
         ChangeNotifierProvider<AuthController>.value(value: authController),
         ChangeNotifierProvider<OnboardingController>(
           create: (_) => OnboardingController(authService),
@@ -63,7 +88,7 @@ class AuthGate extends StatelessWidget {
       case AuthStatus.unauthenticated:
         return const LoginScreen();
       case AuthStatus.authenticated:
-        return auth.needsOnboarding ? const OnboardingScreen() : const HomePlaceholderScreen();
+        return auth.needsOnboarding ? const OnboardingScreen() : const HomeShell();
     }
   }
 }
