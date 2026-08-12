@@ -105,5 +105,46 @@
     "placeholders": {
       "bandName": {"type": "String"}
     }
-  }
+  },
+
+  "menuTitle": "Menü",
+  "menuMyData": "Meine Daten",
+  "menuMyDataSubtitle": "Bearbeite deine Profilinformationen",
+  "menuFavorites": "Favoriten",
+  "menuFavoritesSubtitle": "Meine Favoriten",
+  "menuSecurity": "Sicherheit",
+  "menuSecuritySubtitle": "Ändere dein Zugangspasswort",
+  "menuPreferences": "Einstellungen",
+  "menuPreferencesSubtitle": "Passe deine App-Erfahrung an",
+  "menuFooterDevelopedBy": "Entwickelt von GTMZ Tech Solutions S.A.",
+
+  "myDataTitle": "Meine Daten",
+  "myDataDeleteAccount": "Konto löschen",
+  "myDataSaveSuccess": "Profil erfolgreich aktualisiert",
+
+  "deleteAccountTitle": "Möchtest du dein Konto wirklich löschen?",
+  "deleteAccountWarning": "Diese Aktion kann nicht rückgängig gemacht werden. Alle deine Daten, Interessen und Favoriten werden dauerhaft gelöscht.",
+
+  "securityTitle": "Sicherheit",
+  "securityCurrentPassword": "Aktuelles Passwort",
+  "securityNewPassword": "Neues Passwort",
+  "securityConfirmPassword": "Neues Passwort bestätigen",
+  "securitySave": "Passwort ändern",
+  "securitySuccess": "Passwort erfolgreich geändert",
+  "securityErrorWrongCurrent": "Aktuelles Passwort ist falsch",
+  "securityErrorMismatch": "Die Passwörter stimmen nicht überein",
+
+  "preferencesTitle": "Einstellungen",
+  "preferencesAppearance": "Erscheinungsbild ändern",
+  "preferencesLanguage": "Sprache ändern",
+  "appearanceLight": "Heller Modus",
+  "appearanceDark": "Dunkler Modus",
+  "appearanceSystem": "Geräteeinstellung verwenden",
+  "languagePtBr": "Português - Brasil",
+  "languageEnUk": "English - UK",
+  "languageEsEs": "Español - España",
+  "languageDeDe": "Deutsch - Deutschland",
+
+  "favoritesTitle": "Favoriten",
+  "favoritesEmpty": "Du hast noch keinen Ort favorisiert"
 }

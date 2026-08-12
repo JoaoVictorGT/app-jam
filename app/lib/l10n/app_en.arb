@@ -105,5 +105,46 @@
     "placeholders": {
       "bandName": {"type": "String"}
     }
-  }
+  },
+
+  "menuTitle": "Menu",
+  "menuMyData": "My Data",
+  "menuMyDataSubtitle": "Edit your profile information",
+  "menuFavorites": "Favorites",
+  "menuFavoritesSubtitle": "My Favorites",
+  "menuSecurity": "Security",
+  "menuSecuritySubtitle": "Change your access password",
+  "menuPreferences": "Preferences",
+  "menuPreferencesSubtitle": "Customize your app experience",
+  "menuFooterDevelopedBy": "Developed by GTMZ Tech Solutions S.A.",
+
+  "myDataTitle": "My Data",
+  "myDataDeleteAccount": "Delete account",
+  "myDataSaveSuccess": "Profile updated successfully",
+
+  "deleteAccountTitle": "Are you sure you want to delete your account?",
+  "deleteAccountWarning": "This action cannot be undone. All your data, interests and favorites will be permanently deleted.",
+
+  "securityTitle": "Security",
+  "securityCurrentPassword": "Current password",
+  "securityNewPassword": "New password",
+  "securityConfirmPassword": "Confirm new password",
+  "securitySave": "Change password",
+  "securitySuccess": "Password changed successfully",
+  "securityErrorWrongCurrent": "Current password is incorrect",
+  "securityErrorMismatch": "Passwords do not match",
+
+  "preferencesTitle": "Preferences",
+  "preferencesAppearance": "Change appearance",
+  "preferencesLanguage": "Change language",
+  "appearanceLight": "Light mode",
+  "appearanceDark": "Dark mode",
+  "appearanceSystem": "Use device setting",
+  "languagePtBr": "Português - Brasil",
+  "languageEnUk": "English - UK",
+  "languageEsEs": "Español - España",
+  "languageDeDe": "Deutsch - Deutschland",
+
+  "favoritesTitle": "Favorites",
+  "favoritesEmpty": "You haven't favorited any place yet"
 }
